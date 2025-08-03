@@ -1,0 +1,86 @@
+#########################
+# Build & Publish Files
+#########################
+bin/
+obj/
+out/
+publish/
+*.exe
+*.dll
+*.pdb
+
+#########################
+# User & VS Settings
+#########################
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+.vs/
+.vscode/
+
+#########################
+# Logs & Temp Files
+#########################
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+*.db
+*.sqlite
+*.mdf
+*.ldf
+*.zip
+*.7z
+
+#########################
+# OS-Specific
+#########################
+Thumbs.db
+ehthumbs.db
+.DS_Store
+Icon?
+Desktop.ini
+$RECYCLE.BIN/
+
+#########################
+# NuGet & Packages
+#########################
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+#########################
+# Rider & ReSharper
+#########################
+.idea/
+*.DotSettings.user
+_ReSharper*/
+*.ncrunch*
+.*crunch*.local.xml
+
+#########################
+# Entity Framework
+#########################
+Migrations/
+*.sqlite
+
+#########################
+# Secrets & Configs
+#########################
+appsettings.json
+appsettings.Development.json
+secrets.json
+
+#########################
+# Others
+#########################
+TestResults/
+*.Designer.cs
+*.g.cs
+*.i.cs
+*.dbmdl
